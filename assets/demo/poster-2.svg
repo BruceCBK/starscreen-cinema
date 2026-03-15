@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="840" viewBox="0 0 600 840" fill="none">
+  <rect width="600" height="840" rx="36" fill="#151B27"/>
+  <rect x="26" y="26" width="548" height="788" rx="28" fill="url(#paint0_linear)"/>
+  <rect x="66" y="108" width="204" height="12" fill="#F6DDC1" fill-opacity="0.72"/>
+  <rect x="66" y="134" width="134" height="12" fill="#F6DDC1" fill-opacity="0.4"/>
+  <path d="M84 612C154 560 230 532 312 526C386 520 460 540 520 586V792H84V612Z" fill="#2B364B" fill-opacity="0.84"/>
+  <text x="66" y="676" fill="#FFF7EE" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="72" font-weight="800">城市底片</text>
+  <text x="66" y="728" fill="#D3E3FF" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="24" letter-spacing="4">URBAN NEGATIVE</text>
+  <defs>
+    <linearGradient id="paint0_linear" x1="70" y1="54" x2="524" y2="812" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#30445B"/>
+      <stop offset="0.45" stop-color="#6C83A8"/>
+      <stop offset="1" stop-color="#EBA15A"/>
+    </linearGradient>
+  </defs>
+</svg>

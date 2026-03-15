@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="840" viewBox="0 0 600 840" fill="none">
+  <rect width="600" height="840" rx="36" fill="#171927"/>
+  <rect x="26" y="26" width="548" height="788" rx="28" fill="url(#paint0_linear)"/>
+  <rect x="110" y="146" width="380" height="220" rx="24" fill="#F6D2A4" fill-opacity="0.22"/>
+  <path d="M84 606C162 562 236 546 306 558C384 570 454 620 514 692V794H84V606Z" fill="#1C2433" fill-opacity="0.82"/>
+  <text x="58" y="672" fill="#FFF7EE" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="72" font-weight="800">声浪计划</text>
+  <text x="58" y="724" fill="#FFE2C6" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="24" letter-spacing="4">THE WAVE FILES</text>
+  <defs>
+    <linearGradient id="paint0_linear" x1="54" y1="36" x2="530" y2="816" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#3A2447"/>
+      <stop offset="0.42" stop-color="#994268"/>
+      <stop offset="1" stop-color="#F1A560"/>
+    </linearGradient>
+  </defs>
+</svg>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
+  <rect x="4" y="4" width="56" height="56" rx="18" fill="url(#paint0_linear)"/>
+  <path d="M22.667 16.667A5.333 5.333 0 0 1 28 11.333h21.333a5.333 5.333 0 0 1 5.334 5.334v21.333a5.333 5.333 0 0 1-5.334 5.333H28A5.333 5.333 0 0 1 22.667 38V16.667Z" stroke="#FFF6EC" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M33.333 11.333v32" stroke="#FFF6EC" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M43.999 11.333v32" stroke="#FFF6EC" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M22.667 19.333H33.334" stroke="#FFF6EC" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M22.667 35.333H33.334" stroke="#FFF6EC" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M22.667 27.333h32" stroke="#FFF6EC" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M44 19.333h10.667" stroke="#FFF6EC" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M44 35.333h10.667" stroke="#FFF6EC" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M14.667 48.667L20 54l10.667-10.667" stroke="#FFD7B2" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <defs>
+    <linearGradient id="paint0_linear" x1="12" y1="10" x2="53" y2="56" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#131C28"/>
+      <stop offset="0.55" stop-color="#8E4C25"/>
+      <stop offset="1" stop-color="#D58E47"/>
+    </linearGradient>
+  </defs>
+</svg>

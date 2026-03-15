@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="840" viewBox="0 0 600 840" fill="none">
+  <rect width="600" height="840" rx="36" fill="#111827"/>
+  <rect x="26" y="26" width="548" height="788" rx="28" fill="url(#paint0_linear)"/>
+  <circle cx="485" cy="132" r="86" fill="#FFB067" fill-opacity="0.72"/>
+  <path d="M0 558C110 478 203 443 279 453C396 469 471 586 600 580V840H0V558Z" fill="#0F172A" fill-opacity="0.76"/>
+  <text x="48" y="118" fill="#FFE8D1" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="28" letter-spacing="6">STAR CURTAIN</text>
+  <text x="48" y="654" fill="#FFF7EE" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="72" font-weight="800">流火侦探</text>
+  <text x="48" y="712" fill="#FFD9B4" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="24" letter-spacing="4">CITY CASEFILES</text>
+  <defs>
+    <linearGradient id="paint0_linear" x1="70" y1="72" x2="520" y2="760" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1F2937"/>
+      <stop offset="0.48" stop-color="#A34A1E"/>
+      <stop offset="1" stop-color="#D28A42"/>
+    </linearGradient>
+  </defs>
+</svg>

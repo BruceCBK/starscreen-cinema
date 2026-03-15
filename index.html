@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>星幕影院</title>
+  <meta name="description" content="支持多片源切换、分类浏览、搜索和在线播放的多页面影视站。">
+  <link rel="icon" type="image/svg+xml" href="./assets/icons/site-icon.svg">
+  <link rel="stylesheet" href="./assets/css/styles.css">
+  <script type="module" src="./assets/js/index.js"></script>
+</head>
+<body data-page="home">
+  <div id="shell-root"></div>
+
+  <main class="page-main home-main">
+    <section class="hero-shell">
+      <div class="hero-panel surface-card hero-primary">
+        <div id="featuredStage" class="feature-stage"></div>
+        <div id="heroStats" class="stats-grid"></div>
+      </div>
+
+      <aside class="hero-panel surface-card hero-secondary">
+        <div class="section-label">热门榜单</div>
+        <h2 id="rankingTitle" class="side-title">今日人气</h2>
+        <p id="rankingMeta" class="helper-text">正在整理当前片源里的热门内容。</p>
+        <div id="rankingList" class="rank-list"></div>
+      </aside>
+    </section>
+
+    <section class="surface-card controls-panel">
+      <div class="controls-top">
+        <form id="searchForm" class="search-form">
+          <div class="field-stack grow">
+          <label for="searchInput" class="field-label">搜片名</label>
+          <input id="searchInput" name="keyword" type="search" class="text-input" placeholder="输入片名、演员或关键词">
+        </div>
+          <div class="search-actions">
+            <button type="submit" class="primary-btn">立即搜索</button>
+            <button type="button" id="clearSearchBtn" class="ghost-btn">清空筛选</button>
+          </div>
+        </form>
+      </div>
+      <div class="category-wrap">
+        <div class="section-label">按类型找片</div>
+        <div id="categoryTabs" class="category-strip"></div>
+      </div>
+    </section>
+
+    <section id="continueSection" class="surface-card continue-panel" hidden>
+      <div class="section-head compact-head">
+        <div>
+          <p class="section-label">继续观看</p>
+          <h2 class="section-title small-title">上次看到这里</h2>
+        </div>
+        <p id="continueMeta" class="section-meta">播放过的影片会出现在这里，方便下次直接接着看。</p>
+      </div>
+      <div id="continueGrid" class="continue-grid"></div>
+    </section>
+
+    <section id="spotlightSection" class="surface-card spotlight-panel">
+      <div class="section-head compact-head">
+        <div>
+          <p class="section-label">精选推荐</p>
+          <h2 id="spotlightTitle" class="section-title small-title">今晚值得点开的内容</h2>
+        </div>
+        <p id="spotlightMeta" class="section-meta">首页会优先整理值得先看的影片。</p>
+      </div>
+      <div id="spotlightGrid" class="media-grid compact-grid spotlight-grid"></div>
+    </section>
+
+    <section id="categoryShelves" class="catalog-shelves" hidden></section>
+
+    <section class="results-panel">
+      <div class="section-head">
+        <div>
+          <p class="section-label">正在热播</p>
+          <h2 id="resultsTitle" class="section-title">正在载入首页数据</h2>
+        </div>
+        <p id="resultsMeta" class="section-meta">请稍候，正在同步分类与分页信息。</p>
+      </div>
+
+      <div id="resultsGrid" class="media-grid home-grid"></div>
+      <div id="pagination" class="pagination"></div>
+    </section>
+  </main>
+
+  <div id="toast-root" class="toast-root"></div>
+</body>
+</html>

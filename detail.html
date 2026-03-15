@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>影片详情 - 星幕影院</title>
+  <meta name="description" content="查看影片海报、剧情、演员信息和可播放线路。">
+  <link rel="icon" type="image/svg+xml" href="./assets/icons/site-icon.svg">
+  <link rel="stylesheet" href="./assets/css/styles.css">
+  <script type="module" src="./assets/js/detail.js"></script>
+</head>
+<body data-page="detail">
+  <div id="shell-root"></div>
+
+  <main class="page-main detail-main">
+    <section class="detail-layout">
+      <div class="surface-card poster-panel">
+        <div class="poster-box detail-poster-box">
+          <img id="detailPoster" alt="影片海报" class="poster-image" hidden>
+          <div id="detailPosterFallback" class="poster-fallback large">等待载入海报</div>
+          <span id="detailRemark" class="poster-badge"></span>
+        </div>
+      </div>
+
+      <div class="surface-card detail-panel">
+        <div class="section-label">影片详情</div>
+        <h1 id="detailTitle" class="detail-title">正在加载影片资料</h1>
+        <p id="detailMeta" class="detail-meta">正在同步数据源信息...</p>
+
+        <div id="detailFacts" class="facts-grid"></div>
+
+        <div class="action-row">
+          <a id="playNowBtn" class="primary-btn" href="./index.html">立即播放</a>
+          <a id="backHomeBtn" class="ghost-btn" href="./index.html">返回首页</a>
+        </div>
+
+        <div class="copy-block">
+          <div class="section-label">剧情简介</div>
+          <p id="detailDescription" class="long-copy">正在读取剧情简介...</p>
+        </div>
+
+        <div class="play-selection">
+          <div class="section-label">可用线路</div>
+          <div id="lineTabs" class="line-tabs"></div>
+          <div class="section-label">剧集选择</div>
+          <div id="episodeList" class="episode-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="surface-card related-panel">
+      <div class="section-head compact-head">
+        <div>
+          <p class="section-label">同类推荐</p>
+          <h2 id="relatedTitle" class="section-title">正在查找相关内容</h2>
+        </div>
+        <p id="relatedMeta" class="section-meta">根据当前分类自动拉取。</p>
+      </div>
+      <div id="relatedGrid" class="media-grid compact-grid"></div>
+    </section>
+  </main>
+
+  <div id="toast-root" class="toast-root"></div>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>在线播放 - 星幕影院</title>
+  <meta name="description" content="支持 m3u8 和常见直链媒体的在线播放页面。">
+  <link rel="icon" type="image/svg+xml" href="./assets/icons/site-icon.svg">
+  <link rel="stylesheet" href="./assets/css/styles.css">
+  <script defer src="./assets/vendor/hls.min.js"></script>
+  <script type="module" src="./assets/js/play.js"></script>
+</head>
+<body data-page="play">
+  <div id="shell-root"></div>
+
+  <main class="page-main play-main">
+    <section class="player-layout">
+      <div class="player-column">
+        <div class="surface-card player-stage">
+          <div class="video-frame">
+            <video id="videoPlayer" controls playsinline preload="metadata"></video>
+            <div id="playerHint" class="player-hint">播放器准备中...</div>
+          </div>
+
+          <div class="player-actions">
+            <div>
+              <p class="section-label">当前播放</p>
+              <h1 id="playerTitle" class="player-title">正在准备播放页</h1>
+              <p id="playerMeta" class="player-meta">系统会优先选中支持 m3u8 的线路。</p>
+            </div>
+            <div class="inline-actions">
+              <button id="prevEpisodeBtn" class="ghost-btn" type="button">上一集</button>
+              <button id="nextEpisodeBtn" class="primary-btn" type="button">下一集</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="surface-card player-copy">
+          <div class="section-label">剧情简介</div>
+          <p id="playerDescription" class="long-copy">正在同步影片简介...</p>
+        </div>
+      </div>
+
+      <aside class="surface-card playlist-card">
+        <div class="section-label">切换线路</div>
+        <div id="playLineTabs" class="line-tabs"></div>
+
+        <div class="playlist-head">
+          <div>
+            <p class="section-label">剧集列表</p>
+            <h2 id="playlistTitle" class="section-title small-title">请选择播放内容</h2>
+          </div>
+          <a id="backDetailBtn" class="text-link" href="./index.html">返回详情</a>
+        </div>
+
+        <div id="playEpisodeList" class="episode-grid player-episodes"></div>
+      </aside>
+    </section>
+  </main>
+
+  <div id="toast-root" class="toast-root"></div>
+</body>
+</html>

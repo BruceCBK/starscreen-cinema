@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="840" viewBox="0 0 600 840" fill="none">
+  <rect width="600" height="840" rx="36" fill="#121622"/>
+  <rect x="26" y="26" width="548" height="788" rx="28" fill="url(#paint0_linear)"/>
+  <circle cx="300" cy="214" r="126" fill="#9FD3FF" fill-opacity="0.18"/>
+  <circle cx="300" cy="214" r="68" fill="#FFDF86" fill-opacity="0.62"/>
+  <path d="M96 612C170 560 240 538 306 546C386 556 450 608 506 682V794H96V612Z" fill="#111827" fill-opacity="0.76"/>
+  <text x="58" y="674" fill="#FFF8EE" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="72" font-weight="800">星野远航</text>
+  <text x="58" y="726" fill="#D7F5FF" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="24" letter-spacing="4">STARFIELD ROUTE</text>
+  <defs>
+    <linearGradient id="paint0_linear" x1="60" y1="30" x2="522" y2="820" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#243251"/>
+      <stop offset="0.5" stop-color="#3F6CB0"/>
+      <stop offset="1" stop-color="#E39B5D"/>
+    </linearGradient>
+  </defs>
+</svg>

@@ -1,0 +1,28 @@
+配置接口 (复制其中一条即可)： 
+
+肥猫：http://肥猫.com
+备用：http://hello.肥猫.com
+
+饭太硬：http://www.饭太硬.com/tv
+备用：http://www.饭太硬.net/tv
+
+王小二：http://tvbox.王二小放牛娃.top
+
+小米：http://miqk.cc/小米/DEMO.json
+
+潇洒：https://9877.kstore.space/AnotherD/api.json
+
+巧技：http://cdn.qiaoji8.com/tvbox.json
+
+南风：https://gh-proxy.com/https://raw.githubusercontent.com/yoursmile66/TVBox/main/XC.json
+
+香雅情：https://gh-proxy.com/https://raw.githubusercontent.com/xyq254245/xyqonlinerule/main/XYQTVBox.json
+
+盒子迷：https://盒子迷.top/禁止贩卖
+
+【食用方法】： 下载安装 APP -> 设置 -> 配置地址 -> 粘贴上面的接口 -> 确定。
+部分版本还支持扫码推送，用手机扫电视上的二维码就能搞定。
+
+建议优先用前几个，稳定性更好。配置完记得返回首页自动加载资源，失败就换一个接口试试。祝你观影愉快！
+
+资源仅供学习，请低调使用。 🤫

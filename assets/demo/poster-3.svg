@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="840" viewBox="0 0 600 840" fill="none">
+  <rect width="600" height="840" rx="36" fill="#0E1723"/>
+  <rect x="26" y="26" width="548" height="788" rx="28" fill="url(#paint0_linear)"/>
+  <ellipse cx="314" cy="278" rx="214" ry="164" fill="#F4F7FB" fill-opacity="0.16"/>
+  <path d="M82 544C152 492 220 468 286 472C398 478 472 574 520 632V796H82V544Z" fill="#08111B" fill-opacity="0.7"/>
+  <text x="62" y="666" fill="#FFF8F0" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="72" font-weight="800">雾海之上</text>
+  <text x="62" y="720" fill="#D8E6F4" font-family="Noto Sans SC, Microsoft YaHei, sans-serif" font-size="24" letter-spacing="4">BEYOND THE FOG SEA</text>
+  <defs>
+    <linearGradient id="paint0_linear" x1="60" y1="30" x2="526" y2="820" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#22354C"/>
+      <stop offset="0.42" stop-color="#6A8DA8"/>
+      <stop offset="1" stop-color="#CDB189"/>
+    </linearGradient>
+  </defs>
+</svg>
